@@ -3,10 +3,9 @@
 
 ***
 
-**## Welcome to the Color4 documentation!**
+# ** Welcome to the Color4 documentation!**
 
 ***
 
 
 Here you will find all the documentation for the various functions of the Color4 library.
-
